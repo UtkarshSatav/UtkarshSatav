@@ -108,12 +108,12 @@ status:     Working from home 🏠
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg">
-  <img alt="Stats" src="./profile-summary-card-output/github/3-stats.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/monokai/3-stats.svg">
+  <img alt="Stats" src="./profile-summary-card-output/default/3-stats.svg" width="49%">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg">
-  <img alt="Most used languages" src="./profile-summary-card-output/github/2-most-commit-language.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/monokai/2-most-commit-language.svg">
+  <img alt="Most used languages" src="./profile-summary-card-output/default/2-most-commit-language.svg" width="49%">
 </picture>
 
 ![Streak](https://streak-stats.demolab.com?user=UtkarshSatav&hide_border=true)
